@@ -1,0 +1,24 @@
+.card {
+  cursor: default;
+  opacity: 1;
+  transform: rotate(0deg);
+}
+
+.image {
+  width: 100%;
+  height: 150px;
+  display: block;
+  border-radius: 4px;
+  object-fit: cover;
+  opacity: 1;
+}
+
+.title {
+  margin-top: 8px;
+  font-size: 12px;
+  line-height: 1.3;
+  color: #8c8c8c;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

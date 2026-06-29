@@ -1,0 +1,22 @@
+@use '../../styles/variables' as *;
+
+.button {
+  height: 44px;
+  padding: 0 24px;
+  background: $gold-button;
+  color: #000;
+  border: none;
+  border-radius: $radius;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  flex-shrink: 0;
+}
+
+.button:hover {
+  background: $gold-button-hover;
+}

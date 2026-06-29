@@ -1,0 +1,7 @@
+@use './reset';
+@use './variables';
+
+body {
+  background: variables.$bg;
+  color: variables.$text;
+}
